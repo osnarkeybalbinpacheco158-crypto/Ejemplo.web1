@@ -1,0 +1,208 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Fondo general */
+body {
+  background: #111;
+  color: #eaeaea;
+  line-height: 1.6;
+}
+
+/* Encabezado */
+header {
+  background: #0d0d0d;
+  text-align: center;
+  padding: 3rem 1rem;
+  border-bottom: 2px solid #c62828; /* Rojo elegante */
+}
+
+header .perfil img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 3px solid #2ecc71; /* Verde acento */
+  margin-bottom: 1rem;
+}
+
+header h1 {
+  font-size: 2.4rem;
+  font-weight: 600;
+  color: #eaeaea;
+}
+
+header p {
+  color: #2ecc71;
+  font-weight: 500;
+  font-size: 1.1rem;
+}
+
+/* Secciones */
+section {
+  padding: 3rem 2rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+section h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+  color: #c62828;
+  border-bottom: 2px solid #2ecc71;
+  display: inline-block;
+  padding-bottom: 6px;
+  font-weight: 600;
+}
+
+/* Sobre mí */
+#about p {
+  text-align: center;
+  font-size: 1.05rem;
+  color: #918b8b;
+  max-width: 750px;
+  margin: auto;
+}
+
+/* Proyectos */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.card {
+  background: #1a1a1a;
+  padding: 1.5rem;
+  border-radius: 10px;
+  text-align: center;
+  border: 1px solid #2c2c2c;
+  transition: 0.3s ease;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.card h3 {
+  color: #2ecc71;
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.card p {
+  color: #aaa;
+  font-size: 0.95rem;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(198, 40, 40, 0.4);
+  border-color: #c62828;
+}
+
+/* ================== SECCIÓN CONTACTO ================== */
+#contact {
+  background: #1a1a1a;         /* Fondo oscuro */
+  padding: 2rem;               /* Espaciado interno */
+  margin-top: 3rem;            /* Separación hacia arriba */
+  border-radius: 10px;         /* Bordes redondeados */
+}
+
+#contact h2 {
+  text-align: center;          /* Centrar título */
+  color: #2ecc71;              /* Verde elegante */
+  margin-bottom: 1.5rem;
+}
+
+.contact-container {
+  display: grid;               /* Diseño en columnas */
+  grid-template-columns: 1fr 1fr; /* 2 columnas */
+  gap: 1.5rem;                 /* Espacio entre columnas */
+}
+
+.info, .contact-form {
+  background: #111;            /* Fondo más oscuro */
+  padding: 1.5rem;             /* Espaciado interno */
+  border-radius: 8px;          /* Bordes suaves */
+}
+
+.info h3 {
+  color: #c62828;              /* Rojo elegante */
+  margin-bottom: 1rem;
+}
+
+.info p {
+  color: #ccc;                 /* Texto gris */
+  margin: .4rem 0;
+}
+
+.socials a {
+  margin: .2rem;
+  padding: .4rem .8rem;
+  border: 1px solid #2ecc71;
+  border-radius: 6px;
+  color: #2ecc71;
+  text-decoration: none;
+}
+
+.socials a:hover {
+  background: #c62828;
+  color: #fff;
+  border-color: #c62828;
+}
+
+.contact-form h3 {
+  color: #2ecc71;
+  margin-bottom: 1rem;
+}
+
+.contact-form input, .contact-form textarea {
+  width: 100%;
+  margin: .5rem 0;
+  padding: .6rem;
+  border: none;
+  border-radius: 6px;
+  background: #1f1f1f;
+  color: #fff;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: .7rem;
+  background: #c62828;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: #2ecc71;
+}
+
+@media(max-width:768px){
+  .contact-container {
+    grid-template-columns: 1fr; /* En pantallas pequeñas, solo 1 columna */
+  }
+}
+
+/* Footer */
+footer {
+  background: #0d0d0d;
+  text-align: center;
+  padding: 1rem;
+  color: #777;
+  border-top: 2px solid #c62828;
+  font-size: 0.9rem;
+}
+
+
